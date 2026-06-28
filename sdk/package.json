@@ -1,0 +1,39 @@
+{
+  "name": "@privacy-protocol/beacon",
+  "version": "0.1.0",
+  "description": "Client SDK for the Beacon ZK proof oracle — generate membership proofs and verify them on-chain via the VerifierHub.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "circuits", "README.md"],
+  "sideEffects": false,
+  "keywords": ["zk", "noir", "ultrahonk", "privacy", "beacon", "privacy-protocol", "proof", "membership"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "viem": "^2.53.1"
+  },
+  "peerDependencies": {
+    "@aztec/bb.js": "3.0.0-nightly.20251104",
+    "@noir-lang/noir_js": "1.0.0-beta.16"
+  },
+  "devDependencies": {
+    "@aztec/bb.js": "3.0.0-nightly.20251104",
+    "@noir-lang/noir_js": "1.0.0-beta.16",
+    "@types/node": "^24.0.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}

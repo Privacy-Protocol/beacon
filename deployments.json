@@ -1,0 +1,10 @@
+{
+  "ethereum-sepolia": {
+    "chainId": 11155111,
+    "CircuitRegistry": "0x7d4aeE3Fd0c84545B84263C98233392b4180fDb5",
+    "VerifierHub": "0x61AC77da289D9f76B2F91C371bC6bba20cDCa807",
+    "MembershipVerifier": "0x6554ebdBc25e9023BC80006775958be57f8d8ea1",
+    "membershipCircuitId": "0x05559ff444cd5e85ff9633527685ac1e6009465c3ee0635569270e76d2c9597b",
+    "registryOwner": "0x9ce826910f5e22A6e22A6a0418033b2677505752"
+  }
+}
