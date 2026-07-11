@@ -10,7 +10,6 @@ out/
 # Docs
 docs/
 
-# Internal handoff notes (kept local, not published)
 HANDOFF.md
 
 # Dotenv file
